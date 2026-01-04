@@ -1,0 +1,26 @@
+# Core
+pandas
+numpy
+pyarrow
+scikit-learn
+matplotlib
+seaborn
+jupyter
+
+# Embeddings & vector DB
+sentence-transformers
+faiss-cpu
+chromadb
+
+# RAG / LLM
+transformers
+langchain
+
+# App
+gradio
+
+# Utils
+python-dotenv
+pytest
+black
+isort
